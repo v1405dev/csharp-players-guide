@@ -1,2 +1,6 @@
 <Solution>
+  <Folder Name="/Part1-TheBasics/" />
+  <Folder Name="/Part1-TheBasics/Level03-HelloWorld/">
+    <Project Path="Part1-TheBasics/Level03-HelloWorld/HelloWorld/HelloWorld.csproj" />
+  </Folder>
 </Solution>

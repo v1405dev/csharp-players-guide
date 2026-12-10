@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Every second counts!");
+﻿Console.WriteLine("Every second counts.");

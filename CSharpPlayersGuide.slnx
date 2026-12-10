@@ -2,6 +2,7 @@
   <Folder Name="/Part1-TheBasics/" />
   <Folder Name="/Part1-TheBasics/Level03-HelloWorld/">
     <Project Path="Part1-TheBasics/Level03-HelloWorld/HelloWorld/HelloWorld.csproj" />
+    <Project Path="Part1-TheBasics/Level03-HelloWorld/TheMakingsOfAProgrammer/TheMakingsOfAProgrammer.csproj" />
     <Project Path="Part1-TheBasics/Level03-HelloWorld/WhatComesNext/WhatComesNext.csproj" />
   </Folder>
 </Solution>

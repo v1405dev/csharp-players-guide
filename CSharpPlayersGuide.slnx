@@ -27,5 +27,6 @@
   </Folder>
   <Folder Name="/Part1-TheBasics/Level10-Switches/">
     <Project Path="Part1-TheBasics/Level10-Switches/BuyingInventory/BuyingInventory.csproj" />
+    <Project Path="Part1-TheBasics/Level10-Switches/DiscountedInventory/DiscountedInventory.csproj" />
   </Folder>
 </Solution>

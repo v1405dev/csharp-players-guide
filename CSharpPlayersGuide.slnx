@@ -6,4 +6,7 @@
     <Project Path="Part1-TheBasics/Level03-HelloWorld/TheMakingsOfAProgrammer/TheMakingsOfAProgrammer.csproj" />
     <Project Path="Part1-TheBasics/Level03-HelloWorld/WhatComesNext/WhatComesNext.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level04-Comments/">
+    <Project Path="Part1-TheBasics/Level04-Comments/TheThingNamer/TheThingNamer.csproj" />
+  </Folder>
 </Solution>

@@ -30,6 +30,7 @@
     <Project Path="Part1-TheBasics/Level10-Switches/DiscountedInventory/DiscountedInventory.csproj" />
   </Folder>
   <Folder Name="/Part1-TheBasics/Level11-Looping/">
+    <Project Path="Part1-TheBasics/Level11-Looping/TheMagicCannon/TheMagicCannon.csproj" />
     <Project Path="Part1-TheBasics/Level11-Looping/ThePrototype/ThePrototype.csproj" />
   </Folder>
 </Solution>

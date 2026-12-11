@@ -14,6 +14,7 @@
     <Project Path="Part1-TheBasics/Level06-TheCSharpTypeSystem/TheVariableShopReturns/TheVariableShopReturns.csproj" />
   </Folder>
   <Folder Name="/Part1-TheBasics/Level07-Math/">
+    <Project Path="Part1-TheBasics/Level07-Math/TheDominionOfKings/TheDominionOfKings.csproj" />
     <Project Path="Part1-TheBasics/Level07-Math/TheFourSistersAndTheDuckbear/TheFourSistersAndTheDuckbear.csproj" />
     <Project Path="Part1-TheBasics/Level07-Math/TheTriangleFarmer/TheTriangleFarmer.csproj" />
   </Folder>

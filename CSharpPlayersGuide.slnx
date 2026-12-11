@@ -9,4 +9,7 @@
   <Folder Name="/Part1-TheBasics/Level04-Comments/">
     <Project Path="Part1-TheBasics/Level04-Comments/TheThingNamer/TheThingNamer.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level06-TheCSharpTypeSystem/">
+    <Project Path="Part1-TheBasics/Level06-TheCSharpTypeSystem/TheVariableShop/TheVariableShop.csproj" />
+  </Folder>
 </Solution>

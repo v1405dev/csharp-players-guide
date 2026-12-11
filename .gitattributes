@@ -1,0 +1,15 @@
+# Normalize line endings: store LF in the repository
+* text=auto eol=lf
+
+# Source and project files
+*.cs     text diff=csharp
+*.csproj text
+*.slnx   text
+*.md     text diff=markdown
+
+# Binary files
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary

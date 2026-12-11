@@ -6,9 +6,9 @@ These are my own solutions to the challenges and boss battles in RB Whitaker's b
 
 ## Requirements
 
-- [.NET SDK](https://dotnet.microsoft.com/download) 6.0 or later (the book targets C# 10 / .NET 6)
+- [.NET SDK](https://dotnet.microsoft.com/download) 11.0 or later (all projects target `net11.0`)
 
-To check your installation:
+The book itself was written for C# 10 / .NET 6, but the projects in this repository target a newer version. To check your installation:
 
 ```bash
 dotnet --version
@@ -26,7 +26,7 @@ cd Part1-TheBasics/Level03-HelloWorld/HelloWorld
 dotnet run
 ```
 
-To build every project at once, run this from the repository root:
+To build every project at once, run this from the repository root (it uses `CSharpPlayersGuide.slnx`):
 
 ```bash
 dotnet build
@@ -36,20 +36,23 @@ dotnet build
 
 ```text
 csharp-players-guide/
+├── .gitattributes
 ├── .gitignore
 ├── CREDITS.md
-├── CSharpPlayersGuide.sln
+├── CSharpPlayersGuide.slnx
 ├── LICENSE
 ├── README.md
-├── Part1-TheBasics/
-│   ├── Level03-HelloWorld/
-│   │   └── HelloWorld/
-│   ├── Level04-Comments/
-│   │   └── TheThingNamer/
-│   └── ...
-├── Part2-ObjectOrientedProgramming/
-└── ...
+└── Part1-TheBasics/
+    ├── Level03-HelloWorld/
+    │   ├── ConsolasAndTelim/
+    │   ├── HelloWorld/
+    │   └── ...
+    ├── Level04-Comments/
+    │   └── TheThingNamer/
+    └── ...
 ```
+
+More parts will be added as I work through the book.
 
 Each challenge is a separate console project in its own folder, for example:
 
@@ -65,7 +68,7 @@ Part1-TheBasics/
 
 - This repository is for learning purposes. The code only uses topics covered in the book up to that point, and I may improve it in the future.
 - I don't copy the challenge texts; I summarize what each one asks for in my own words.
-- If you find a bug or have a suggestion, feel free to open an [issue](../../issues).
+- If you find a bug or have a suggestion, feel free to open an [issue](https://github.com/v1405dev/csharp-players-guide/issues).
 
 ## Credits
 

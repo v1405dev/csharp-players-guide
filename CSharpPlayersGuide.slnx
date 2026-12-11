@@ -25,4 +25,7 @@
     <Project Path="Part1-TheBasics/Level09-DecisionMaking/RepairingTheClocktower/RepairingTheClocktower.csproj" />
     <Project Path="Part1-TheBasics/Level09-DecisionMaking/Watchtower/Watchtower.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level10-Switches/">
+    <Project Path="Part1-TheBasics/Level10-Switches/BuyingInventory/BuyingInventory.csproj" />
+  </Folder>
 </Solution>

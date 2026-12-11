@@ -11,5 +11,6 @@
   </Folder>
   <Folder Name="/Part1-TheBasics/Level06-TheCSharpTypeSystem/">
     <Project Path="Part1-TheBasics/Level06-TheCSharpTypeSystem/TheVariableShop/TheVariableShop.csproj" />
+    <Project Path="Part1-TheBasics/Level06-TheCSharpTypeSystem/TheVariableShopReturns/TheVariableShopReturns.csproj" />
   </Folder>
 </Solution>

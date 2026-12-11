@@ -44,7 +44,7 @@ csharp-players-guide/
 ├── Part1-TheBasics/
 │   ├── Level03-HelloWorld/
 │   │   └── HelloWorld/
-│   ├── Level04-Types/
+│   ├── Level04-Comments/
 │   │   └── TheThingNamer/
 │   └── ...
 ├── Part2-ObjectOrientedProgramming/

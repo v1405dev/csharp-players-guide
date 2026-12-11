@@ -18,4 +18,7 @@
     <Project Path="Part1-TheBasics/Level07-Math/TheFourSistersAndTheDuckbear/TheFourSistersAndTheDuckbear.csproj" />
     <Project Path="Part1-TheBasics/Level07-Math/TheTriangleFarmer/TheTriangleFarmer.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level08-Console2.0/">
+    <Project Path="Part1-TheBasics/Level08-Console2.0/TheDefenseOfConsolas/TheDefenseOfConsolas.csproj" />
+  </Folder>
 </Solution>

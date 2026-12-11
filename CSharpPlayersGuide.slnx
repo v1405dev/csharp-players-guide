@@ -21,4 +21,7 @@
   <Folder Name="/Part1-TheBasics/Level08-Console2.0/">
     <Project Path="Part1-TheBasics/Level08-Console2.0/TheDefenseOfConsolas/TheDefenseOfConsolas.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level09-DecisionMaking/">
+    <Project Path="Part1-TheBasics/Level09-DecisionMaking/RepairingTheClocktower/RepairingTheClocktower.csproj" />
+  </Folder>
 </Solution>

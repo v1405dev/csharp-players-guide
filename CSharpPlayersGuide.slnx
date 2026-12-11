@@ -23,5 +23,6 @@
   </Folder>
   <Folder Name="/Part1-TheBasics/Level09-DecisionMaking/">
     <Project Path="Part1-TheBasics/Level09-DecisionMaking/RepairingTheClocktower/RepairingTheClocktower.csproj" />
+    <Project Path="Part1-TheBasics/Level09-DecisionMaking/Watchtower/Watchtower.csproj" />
   </Folder>
 </Solution>

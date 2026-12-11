@@ -34,6 +34,7 @@
     <Project Path="Part1-TheBasics/Level11-Looping/ThePrototype/ThePrototype.csproj" />
   </Folder>
   <Folder Name="/Part1-TheBasics/Level12-Arrays/">
+    <Project Path="Part1-TheBasics/Level12-Arrays/TheLawsOfFreach/TheLawsOfFreach.csproj" />
     <Project Path="Part1-TheBasics/Level12-Arrays/TheReplicatorOfDTo/TheReplicatorOfDTo.csproj" />
   </Folder>
 </Solution>

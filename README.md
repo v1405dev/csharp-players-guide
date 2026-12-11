@@ -36,11 +36,11 @@ dotnet build
 
 ```text
 csharp-players-guide/
-├── README.md
-├── CREDITS.md
-├── LICENSE
 ├── .gitignore
+├── CREDITS.md
 ├── CSharpPlayersGuide.sln
+├── LICENSE
+├── README.md
 ├── Part1-TheBasics/
 │   ├── Level03-HelloWorld/
 │   │   └── HelloWorld/

@@ -51,4 +51,7 @@
   <Folder Name="/Part2-ObjectOrientedProgramming/Level17-Tuples/">
     <Project Path="Part2-ObjectOrientedProgramming/Level17-Tuples/SimulasSoup/SimulasSoup.csproj" />
   </Folder>
+  <Folder Name="/Part2-ObjectOrientedProgramming/Level18-Classes/">
+    <Project Path="Part2-ObjectOrientedProgramming/Level18-Classes/VinFletchersArrows/VinFletchersArrows.csproj" />
+  </Folder>
 </Solution>

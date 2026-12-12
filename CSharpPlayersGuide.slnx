@@ -57,4 +57,7 @@
   <Folder Name="/Part2-ObjectOrientedProgramming/Level19-InformationHiding/">
     <Project Path="Part2-ObjectOrientedProgramming/Level19-InformationHiding/VinsTrouble/VinsTrouble.csproj" />
   </Folder>
+  <Folder Name="/Part2-ObjectOrientedProgramming/Level20-Properties/">
+    <Project Path="Part2-ObjectOrientedProgramming/Level20-Properties/ThePropertiesOfArrows/ThePropertiesOfArrows.csproj" />
+  </Folder>
 </Solution>

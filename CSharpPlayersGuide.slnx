@@ -41,4 +41,7 @@
     <Project Path="Part1-TheBasics/Level13-Methods/Countdown/Countdown.csproj" />
     <Project Path="Part1-TheBasics/Level13-Methods/TakingANumber/TakingANumber.csproj" />
   </Folder>
+  <Folder Name="/Part1-TheBasics/Level14-MemoryManagement/">
+    <Project Path="Part1-TheBasics/Level14-MemoryManagement/HuntingTheManticore/HuntingTheManticore.csproj" />
+  </Folder>
 </Solution>

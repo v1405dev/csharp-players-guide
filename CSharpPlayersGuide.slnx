@@ -54,4 +54,7 @@
   <Folder Name="/Part2-ObjectOrientedProgramming/Level18-Classes/">
     <Project Path="Part2-ObjectOrientedProgramming/Level18-Classes/VinFletchersArrows/VinFletchersArrows.csproj" />
   </Folder>
+  <Folder Name="/Part2-ObjectOrientedProgramming/Level19-InformationHiding/">
+    <Project Path="Part2-ObjectOrientedProgramming/Level19-InformationHiding/VinsTrouble/VinsTrouble.csproj" />
+  </Folder>
 </Solution>

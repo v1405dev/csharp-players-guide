@@ -44,4 +44,8 @@
   <Folder Name="/Part1-TheBasics/Level14-MemoryManagement/">
     <Project Path="Part1-TheBasics/Level14-MemoryManagement/HuntingTheManticore/HuntingTheManticore.csproj" />
   </Folder>
+  <Folder Name="/Part2-ObjectOrientedProgramming/" />
+  <Folder Name="/Part2-ObjectOrientedProgramming/Level16-Enumerations/">
+    <Project Path="Part2-ObjectOrientedProgramming/Level16-Enumerations/SimulasTest/SimulasTest.csproj" />
+  </Folder>
 </Solution>

@@ -67,7 +67,7 @@ Part1-TheBasics/
 ## Notes
 
 - This repository is for learning purposes. The code only uses topics covered in the book up to that point, and I may improve it in the future.
-- I don't copy the challenge texts; I summarize what each one asks for in my own words.
+- I wrote the solutions myself while working through the book. I used an AI assistant as a helper for polishing some code comments, writing documentation like this README and `.gitattributes`, and checking the repository setup. I reviewed and edited the results myself.
 - If you find a bug or have a suggestion, feel free to open an [issue](https://github.com/v1405dev/csharp-players-guide/issues).
 
 ## Credits

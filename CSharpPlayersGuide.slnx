@@ -38,6 +38,7 @@
     <Project Path="Part1-TheBasics/Level12-Arrays/TheReplicatorOfDTo/TheReplicatorOfDTo.csproj" />
   </Folder>
   <Folder Name="/Part1-TheBasics/Level13-Methods/">
+    <Project Path="Part1-TheBasics/Level13-Methods/Countdown/Countdown.csproj" />
     <Project Path="Part1-TheBasics/Level13-Methods/TakingANumber/TakingANumber.csproj" />
   </Folder>
 </Solution>
